@@ -1,0 +1,418 @@
+/* ================ Сбросс стилей ================ */
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: 'DM Sans', sans-serif;
+    font-style: normal;
+    min-width: 375px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    max-width: 7680;
+    /* border: 1px solid red; */
+}
+
+/* ================ Стили для Хедера ================ */
+
+.header {
+    background-color: #191919;
+    min-height: 120px;
+}
+
+.header-wrapper {
+    margin-right: 70px;
+    margin-left: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-svg {
+    padding-top: 43px;
+    padding-bottom: 43px;
+    cursor: pointer;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu-link {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ================ Стили для 1-й секции ================ */
+
+.cool-niga-man-wrapper {
+    background-color: #191919;
+    padding: 40px 70px 42px 70px;
+    display: flex;
+}
+
+.cool-niga-man-photo {
+    border-radius: 12px;
+}
+
+.cool-niga-info {
+    display: flex;
+    margin-left: 60px;
+    margin-bottom: 130px;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: #fff;
+}
+
+.one {
+    margin-bottom: 90px;
+}
+
+.main-title {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 1.25714;
+    letter-spacing: 0.05em;
+
+    max-width: 526px;
+}
+
+.title-one {
+    display: flex;
+    gap: 25px;
+}
+
+.big {
+    font-weight: 400;
+    font-size: 75px;
+    line-height: 1.17333;
+    letter-spacing: 0.04em;
+}
+
+.big-two {
+    font-weight: 700;
+    font-size: 80px;
+    line-height: 1.1;
+    letter-spacing: 0.04em;
+}
+
+.sub-title-niga {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+.platforms {
+    padding-right: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+    transform: scale(0.9);
+}
+
+.platforms:hover {
+    transform: translateY(-5px);
+}
+
+/* ================ Стили для 2-й  секции ================ */
+
+.LE-wrapper {
+    background-color: #191919;
+    padding: 100px 70px 160px 70px;
+}
+
+.le-h-btn {
+    display: flex;
+    justify-content: space-between;
+    min-height: 99px;
+}
+
+.LE-title {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.2375;
+    letter-spacing: 0.05em;
+    max-width: 513px;
+    max-height: 80px;
+    color: #fff;
+}
+
+.LE-btn {
+    border-radius: 6px;
+    width: 178px;
+    height: 51px;
+    background: #118da8;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.58824;
+    color: #fff;
+    border: none;
+    align-self: center;
+}
+
+article.LE-wrapper-two {
+    border-radius: 32px;
+    padding: 40px 40px;
+    max-height: 545px;
+    background: #000;
+    margin-top: 40px;
+    margin-bottom: 60px;
+    display: flex;
+    flex-direction: row;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+
+
+
+
+
+article.LE-wrapper-two:hover {
+    transform: translateY(-5px);
+    box-shadow: 15px 15px 25px rgba(15, 124, 149, 0.2);
+    background: #020202;
+
+}
+
+
+
+
+.text-part {
+    display: flex;
+    flex-direction: column;
+    margin-left: 52px;
+    margin-top: 8px;
+    margin-right: 40px;
+}
+
+.btn-gear {
+    font-family: 'DM Sans', sans-serif;
+    max-width: 72px;
+    max-height: 28px;
+    border-radius: 6px;
+    background: #191919;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #fff;
+    margin-bottom: 48px;
+}
+
+.sub-title {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.58824;
+    color: #118da8;
+    margin-bottom: 18px;
+}
+
+.audio-title,
+.tricks-title,
+.microphone-title {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.1;
+    letter-spacing: 0.04em;
+    color: #fff;
+    max-width: 701px;
+    max-height: 141px;
+    margin-bottom: 28px;
+}
+
+.audio-text,
+.tricks-text,
+.microphone-text {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 757px;
+    margin-bottom: 18px;
+}
+
+.audio-btn {
+    font-family: 'DM Sans', sans-serif;
+    border-radius: 6px;
+    max-width: 208px;
+    min-height: 51px;
+    background: #118da8;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #fff;
+}
+
+.btn-tricks {
+    font-family: 'DM Sans', sans-serif;
+    max-width: 136px;
+    max-height: 28px;
+    border-radius: 6px;
+    background: #191919;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #fff;
+    margin-bottom: 48px;
+}
+
+
+
+/* ================ Стили для 3-й  секции ================ */
+
+.JP-wrapper {
+    background-color: #191919;
+    padding: 100px 70px 100px 70px;
+
+}
+
+.myh {
+    display: flex;
+}
+
+.myh-text {
+    max-width: 590px;
+
+    display: flex;
+    flex-direction: column;
+    padding-top: 148px;
+    padding-bottom: 148px;
+}
+
+
+
+
+.circle-wrapper {
+    width: 112px;
+    height: 112px;
+    border-radius: 400px;
+
+    background-color: #118da8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.circle-wrapper:hover {
+    background-color: #1189a4;
+    /* Цвет при наведении */
+    transform: scale(0.9);
+    /* Легкое увеличение при наведении */
+}
+
+.circle-wrapper__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    text-decoration: none;
+    /* Убираем подчеркивание */
+}
+
+.circle-wrapper__icon {
+    width: 108px;
+    height: 64px;
+
+    /* Делает стрелку белой */
+}
+
+
+.sub-title-myh {
+
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #118da8;
+    max-width: 126px;
+    max-height: 27px;
+}
+
+
+.JP-title {
+
+    font-weight: 400;
+    font-size: 65px;
+    line-height: 1.21846;
+    letter-spacing: 0.04em;
+    color: #fff;
+    max-width: 496px;
+    margin-bottom: 28px;
+}
+
+
+.info-JP {
+    max-width: 556px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 32px;
+}
+
+
+.info-JP2 {
+    max-width: 528px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+
+}
+
+
+
+.cool-niga-man-photo2 {
+
+    margin-left: 60px;
+    border-radius: 12px;
+    max-width: 650px;
+    max-height: 743px;
+}
+
+
+
+.sub-link {
+    max-width: 126px;
+}
+
+.sub-link:hover {
+    text-decoration-color: #0d7086;
+    ;
+}
